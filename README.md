@@ -27,23 +27,39 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ---
 
-## Technical stack
+## Tech stack
+
+---
 
 ### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)  
-Java · SQL
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+### Backend & APIs
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square)
+
+### Databases & Storage
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 ### ML & Quantitative
 
-Machine Learning · Model Evaluation · Probability & Statistics · Linear Algebra · Algorithms
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-8B5CF6?style=flat-square) ![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-7C3AED?style=flat-square) ![Probability & Statistics](https://img.shields.io/badge/Probability_%26_Statistics-6366F1?style=flat-square) ![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-4F46E5?style=flat-square) ![Algorithms](https://img.shields.io/badge/Algorithms-4338CA?style=flat-square)
 
-### Backend & AI Systems
+### AI & Agentic Systems
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)  
-REST APIs · AI Agents · Workflow Automation
+![AI Agents](https://img.shields.io/badge/AI_Agents-EC4899?style=flat-square) ![LLM Workflows](https://img.shields.io/badge/LLM_Workflows-DB2777?style=flat-square) ![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-C026D3?style=flat-square) ![Human-in-the-Loop](https://img.shields.io/badge/Human--in--the--Loop-A21CAF?style=flat-square)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
 [LinkedIn](https://www.linkedin.com/in/ikrrispatel/)
+
+---
+
+Check out the pinned repositories for some of my featured projects
 
