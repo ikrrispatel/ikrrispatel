@@ -2,8 +2,8 @@
 
 **Computer Science · Machine Learning · Quantitative Methods · Backend Engineering**
 
-> Building reliable AI agents, data-intensive software, and backend systems where correctness, evaluation, and measurable outcomes matter.  
-> Computer Science @ San José State University | San Jose, CA
+> Building reliable AI agents, data-intensive software, and backend systems where correctness and measurable outcomes matter.<br>
+> Computer Science @ San José State University
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&width=900&lines=Building+machine+learning+and+quantitative+systems;Designing+reliable+AI+agents+and+backend+infrastructure;Evaluating+models+under+uncertainty+and+constraints;5%C3%97+hackathon+winner+across+AWS%2C+Lemma+AI%2C+n8n%2C+ElevenLabs%2C+and+Solana;Python+%C2%B7+FastAPI+%C2%B7+Java+%C2%B7+SQL+%C2%B7+TypeScript)](https://git.io/typing-svg)
 
@@ -13,7 +13,7 @@
 
 I’m a Computer Science student at San José State University focused on machine learning, quantitative methods, and backend engineering.
 
-I build reliable software around AI agents, model evaluation, data, and automation. I’m especially interested in problems involving uncertainty, constraints, verification, and measurable outcomes across machine learning, finance, and data-intensive systems.
+I build reliable software around AI agents, model evaluation, data, and automation. I’m especially interested in uncertainty, constraints, verification, and measurable outcomes across machine learning, finance, and data-intensive systems.
 
 ---
 
@@ -47,11 +47,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ### AI & Agentic Systems
 
-![PhoneUse](https://img.shields.io/badge/PhoneUse-2563EB?style=flat-square&logoColor=white) ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI_Agents_SDK-000000?style=flat-square&logo=openai&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI_Agents-8B5CF6?style=flat-square&logoColor=white) ![Policy Enforcement](https://img.shields.io/badge/Policy_Enforcement-64748B?style=flat-square&logoColor=white)
-
-### Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white) ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white) ![Solana](https://img.shields.io/badge/Solana-14F195?style=flat-square&logo=solana&logoColor=111111)
+![PhoneUse](https://img.shields.io/badge/PhoneUse-2563EB?style=flat-square&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI_Agents-8B5CF6?style=flat-square&logoColor=white) ![Policy Enforcement](https://img.shields.io/badge/Policy_Enforcement-64748B?style=flat-square&logoColor=white) ![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-0F766E?style=flat-square&logoColor=white)
 
 ---
 
