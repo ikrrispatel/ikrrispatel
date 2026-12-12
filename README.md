@@ -35,19 +35,23 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ### Backend & APIs
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111111)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111111) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square&logoColor=white)
 
 ### Data & Storage
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-### Infrastructure & Testing
+### ML, Math & Computer Science
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=flat-square&logoColor=white) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-0EA5E9?style=flat-square&logoColor=white) ![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-475569?style=flat-square&logoColor=white) ![Probability & Statistics](https://img.shields.io/badge/Probability_%26_Statistics-0F766E?style=flat-square&logoColor=white) ![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-4F46E5?style=flat-square&logoColor=white) ![Discrete Mathematics](https://img.shields.io/badge/Discrete_Mathematics-64748B?style=flat-square&logoColor=white) ![Algorithms](https://img.shields.io/badge/Algorithms-D97706?style=flat-square&logoColor=white) ![Data Structures](https://img.shields.io/badge/Data_Structures-15803D?style=flat-square&logoColor=white)
 
 ### AI & Agentic Systems
 
 ![PhoneUse](https://img.shields.io/badge/PhoneUse-2563EB?style=flat-square&logoColor=white) ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI_Agents_SDK-000000?style=flat-square&logo=openai&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI_Agents-8B5CF6?style=flat-square&logoColor=white) ![Policy Enforcement](https://img.shields.io/badge/Policy_Enforcement-64748B?style=flat-square&logoColor=white)
+
+### Tools & Integrations
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white) ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white) ![Solana](https://img.shields.io/badge/Solana-14F195?style=flat-square&logo=solana&logoColor=111111)
 
 ---
 
