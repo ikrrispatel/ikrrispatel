@@ -17,7 +17,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ---
 
-## Selected work
+## Currently building
 
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
@@ -27,7 +27,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ---
 
-## Technical stack
+## Tech stack
 
 ### Languages
 
@@ -48,10 +48,6 @@ I build reliable software around AI agents, model evaluation, data, and automati
 ### AI & Agentic Systems
 
 ![AI Agents](https://img.shields.io/badge/AI_Agents-EC4899?style=flat-square&logoColor=white) ![LLM Workflows](https://img.shields.io/badge/LLM_Workflows-DB2777?style=flat-square&logoColor=white) ![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-C026D3?style=flat-square&logoColor=white) ![Human-in-the-Loop](https://img.shields.io/badge/Human--in--the--Loop-A21CAF?style=flat-square&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
