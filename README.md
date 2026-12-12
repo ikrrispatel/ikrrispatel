@@ -5,7 +5,7 @@
 > Building reliable AI agents, data-intensive software, and backend systems where correctness and measurable outcomes matter.<br>
 > Computer Science @ San José State University
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&width=850&lines=Building+AI+agents+and+backend+systems;Evaluating+models+under+uncertainty;Applying+quantitative+methods+to+data-intensive+systems;Python+%C2%B7+TypeScript+%C2%B7+FastAPI+%C2%B7+Node.js)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&width=900&lines=Building+machine+learning+and+quantitative+systems;Designing+reliable+AI+agents+and+backend+infrastructure;Evaluating+models+under+uncertainty+and+constraints;5%C3%97+hackathon+winner+across+AWS%2C+Lemma+AI%2C+n8n%2C+ElevenLabs%2C+and+Solana;Python+%C2%B7+FastAPI+%C2%B7+Java+%C2%B7+SQL+%C2%B7+TypeScript)](https://git.io/typing-svg)
 
 ---
 
