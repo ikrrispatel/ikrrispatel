@@ -3,7 +3,7 @@
 **Computer Science · Machine Learning · Quantitative Methods · Backend Engineering**
 
 > Building reliable AI agents, data-intensive software, and backend systems where correctness, evaluation, and measurable outcomes matter.  
-> Computer Science @ San José State University
+> Computer Science @ San José State University | San Jose, CA
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=false&vCenter=true&width=900&lines=Building+machine+learning+and+quantitative+systems;Designing+reliable+AI+agents+and+backend+infrastructure;Evaluating+models+under+uncertainty+and+constraints;5%C3%97+hackathon+winner+across+AWS%2C+Lemma+AI%2C+n8n%2C+ElevenLabs%2C+and+Solana;Python+%C2%B7+FastAPI+%C2%B7+Java+%C2%B7+SQL+%C2%B7+TypeScript)](https://git.io/typing-svg)
 
@@ -54,10 +54,6 @@ I build reliable software around AI agents, model evaluation, data, and automati
 ### Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-[LinkedIn](https://www.linkedin.com/in/ikrrispatel/)
 
 ---
 
