@@ -26,6 +26,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 | [Unbreak](https://github.com/ikrrispatel/Unbreak) | TypeScript · PhoneUse · Agent Security | Converts unsafe mobile-agent behavior into narrow authorization policies and verifies defended replays. |
 | [Prediction Market Research Terminal](https://github.com/ikrrispatel/prediction-market-research-terminal) | Python · Probability & Statistics · Quantitative Research · Backtesting | Reproducibly evaluates probability calibration and execution strategies with walk-forward validation, explicit costs, and deterministic simulation. |
 | [Bursar Control Room](https://github.com/ikrrispatel/bursar-control-room) | Python · FastAPI · SQLite · ERPNext · Financial Controls | Auditable invoice workflow orchestration and reconciliation with assisted extraction, mandatory human verification, durable execution, and sandbox ERPNext integration. |
+| [High-Performance Matching Engine](https://github.com/ikrrispatel/high-performance-matching-engine) | C++20 · Systems · Quantitative Development | Deterministic price-time matching with replayable events and reproducible latency benchmarks. |
 
 ---
 
@@ -33,7 +34,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
 
 ### Backend & APIs
 
