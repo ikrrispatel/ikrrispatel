@@ -22,7 +22,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
 | [Amends](https://github.com/ikrrispatel/Amends) | TypeScript · AI Agents · Stripe · Notion · Slack | Detects agent execution drift, gates guarded recovery through approval, and verifies the final state. |
-| [Resolve](https://github.com/ikrrispatel/resolve) | TypeScript · Node.js · Agent Systems · Solana | Resolves agent exceptions through escalation, independent validation, abstention, and verified receipts. |
+| [Resolve](https://github.com/ikrrispatel/resolve) | TypeScript · Node.js · Event Sourcing · Agent Systems · Solana | Durable exception resolution with bounded concurrent workflows, provider-health routing, independent validation, idempotent settlement, and receipt-gated continuation. |
 | [Unbreak](https://github.com/ikrrispatel/Unbreak) | TypeScript · PhoneUse · Agent Security | Converts unsafe mobile-agent behavior into narrow authorization policies and verifies defended replays. |
 | [Prediction Market Research Terminal](https://github.com/ikrrispatel/prediction-market-research-terminal) | Python · Probability & Statistics · Quantitative Research · Backtesting | Reproducibly evaluates probability calibration and execution strategies with walk-forward validation, explicit costs, and deterministic simulation. |
 | [Bursar Control Room](https://github.com/ikrrispatel/bursar-control-room) | Python · FastAPI · SQLite · ERPNext · Financial Controls | Auditable invoice workflow orchestration and reconciliation with assisted extraction, mandatory human verification, durable execution, and sandbox ERPNext integration. |
