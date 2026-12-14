@@ -21,6 +21,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
+| [Agent Security Control Plane](https://github.com/ikrrispatel/agent-security-control-plane) | Python · Cybersecurity · MCP · SQLite | Scans agent configuration, explains transitive permissions, and enforces default-deny tool requests at a bound pre-execution gateway. |
 | [Amends](https://github.com/ikrrispatel/Amends) | TypeScript · AI Agents · Stripe · Notion · Slack | Detects agent execution drift, gates guarded recovery through approval, and verifies the final state. |
 | [Resolve](https://github.com/ikrrispatel/resolve) | TypeScript · Node.js · Event Sourcing · Agent Systems · Solana | Durable exception resolution with bounded concurrent workflows, provider-health routing, independent validation, idempotent settlement, and receipt-gated continuation. |
 | [Unbreak](https://github.com/ikrrispatel/Unbreak) | TypeScript · PhoneUse · Agent Security | Converts unsafe mobile-agent behavior into narrow authorization policies and verifies defended replays. |
@@ -50,7 +51,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ### AI & Agentic Systems
 
-![PhoneUse](https://img.shields.io/badge/PhoneUse-2563EB?style=flat-square&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI_Agents-8B5CF6?style=flat-square&logoColor=white) ![Policy Enforcement](https://img.shields.io/badge/Policy_Enforcement-64748B?style=flat-square&logoColor=white) ![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-0F766E?style=flat-square&logoColor=white)
+![PhoneUse](https://img.shields.io/badge/PhoneUse-2563EB?style=flat-square&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI_Agents-8B5CF6?style=flat-square&logoColor=white) ![Policy Enforcement](https://img.shields.io/badge/Policy_Enforcement-64748B?style=flat-square&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-2563EB?style=flat-square&logoColor=white) ![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-0F766E?style=flat-square&logoColor=white)
 
 ---
 
