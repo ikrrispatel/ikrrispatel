@@ -22,6 +22,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
 | [Agent Security Control Plane](https://github.com/ikrrispatel/agent-security-control-plane) | Python · Cybersecurity · MCP · SQLite | Scans agent configuration, explains transitive permissions, and enforces default-deny tool requests at a bound pre-execution gateway. |
+| [CurbSense](https://github.com/ikrrispatel/curbsense) | Python · Computer Vision · Applied Machine Learning · Geospatial Analytics | Reproducible parking-occupancy inference with validated CNRPark provenance, camera-held-out evaluation, calibration, temporal analytics, and a bounded local evidence API. |
 | [Amends](https://github.com/ikrrispatel/Amends) | TypeScript · Next.js · SQLite · Workflow Orchestration · Reconciliation | Detects cross-provider state drift, gates checkpointed compensations behind a server-authenticated reviewer, and verifies five final invariants in a local TEST world. |
 | [Resolve](https://github.com/ikrrispatel/resolve) | TypeScript · Node.js · Event Sourcing · Agent Systems · Solana | Durable exception resolution with bounded concurrent workflows, provider-health routing, independent validation, idempotent settlement, and receipt-gated continuation. |
 | [Unbreak](https://github.com/ikrrispatel/Unbreak) | TypeScript · PhoneUse · Agent Security | Converts unsafe mobile-agent behavior into narrow authorization policies and verifies defended replays. |
