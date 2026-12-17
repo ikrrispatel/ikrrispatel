@@ -31,6 +31,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 | [Predictive Kubernetes Autoscaler](https://github.com/ikrrispatel/predictive-kubernetes-autoscaler) | Python · Kubernetes · Prometheus · Forecasting · k6 | Forecast-driven Deployment scaling with bounded reactive safety, classical baselines, live metrics, and reproducible cluster validation. |
 | [Bursar Control Room](https://github.com/ikrrispatel/bursar-control-room) | Python · FastAPI · SQLite · ERPNext · Financial Controls | Auditable invoice workflow orchestration and reconciliation with assisted extraction, mandatory human verification, durable execution, and sandbox ERPNext integration. |
 | [High-Performance Matching Engine](https://github.com/ikrrispatel/high-performance-matching-engine) | C++20 · Systems · Quantitative Development | Deterministic price-time matching with replayable events and reproducible latency benchmarks. |
+| [Distributed Workflow Execution Engine](https://github.com/ikrrispatel/distributed-workflow-execution-engine) | Go · Distributed Systems · PostgreSQL · Backend Engineering | Coordinates dependency-aware DAG work across independent workers and schedulers with durable leases, fencing-token recovery, retries, and replayable event history. |
 
 ---
 
@@ -38,7 +39,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
 
 ### Backend & APIs
 
