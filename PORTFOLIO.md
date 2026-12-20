@@ -1,0 +1,109 @@
+# Engineering portfolio
+
+[Back to my profile](README.md)
+
+<!-- portfolio:start -->
+## Systems and Performance Engineering
+
+### [High-Performance Matching Engine](https://github.com/ikrrispatel/high-performance-matching-engine)
+
+C++20 · [v0.1.0](https://github.com/ikrrispatel/high-performance-matching-engine/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/high-performance-matching-engine/blob/v0.1.0/benchmarks/RESULTS.md)
+
+Built a replayable price-time order book. Local inserts that didn’t cross the spread took 125 ns at p99. The Apple Clang arm64 run timed 100,000 one-lot orders at two prices. It excludes networking, concurrency and crossed orders.
+
+## AI, Machine Learning and Robotics
+
+### [CurbSense](https://github.com/ikrrispatel/curbsense)
+
+Python · Pillow · [v2.0.1](https://github.com/ikrrispatel/curbsense/releases/tag/v2.0.1) · [Evidence](https://github.com/ikrrispatel/curbsense/blob/v2.0.1/README.md)
+
+Estimates parking occupancy from images and checks calibration on cameras held out of training. The classifier can abstain when uncertain. Spatial assignments use image coordinates.
+
+### [DriftRod](https://github.com/ikrrispatel/adaptive-reinforcement-learning-simulator)
+
+Python · PyTorch · MuJoCo · [v0.1.0](https://github.com/ikrrispatel/adaptive-reinforcement-learning-simulator/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/adaptive-reinforcement-learning-simulator/blob/v0.1.0/README.md)
+
+Tested whether torque history helps balance a simulated rod after a load change. Results across ten paired seeds were inconclusive. The estimated difference against memoryless PPO was +0.249 points out of 64, with a paired 95% bootstrap interval of −0.499 to +0.723.
+
+## Distributed Systems and Cloud Infrastructure
+
+### [Distributed Workflow Execution Engine](https://github.com/ikrrispatel/distributed-workflow-execution-engine)
+
+Go · PostgreSQL · [v0.1.0](https://github.com/ikrrispatel/distributed-workflow-execution-engine/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/distributed-workflow-execution-engine/blob/v0.1.0/reports/fault-trials/2026-12-17-seed-20261217.md)
+
+Workers reclaim expired tasks with leases and fencing tokens that prevent stale workers from committing results. A seeded in-memory fault trial recovered all 400 claims and rejected 50 stale completions. Database outages were outside that trial.
+
+### [Predictive Kubernetes Autoscaler](https://github.com/ikrrispatel/predictive-kubernetes-autoscaler)
+
+Python · Kubernetes · Prometheus · [v0.1.1](https://github.com/ikrrispatel/predictive-kubernetes-autoscaler/releases/tag/v0.1.1) · [Evidence](https://github.com/ikrrispatel/predictive-kubernetes-autoscaler/blob/v0.1.1/README.md)
+
+Forecasting prevented latency violations in a simulated recurring burst at the cost of extra replicas. With a two-step startup delay and a 150 ms threshold, the burst violation rate fell from 0.067 to zero as replica-hours rose from 4.80 to 8.62. A surprise flash crowd saw no improvement.
+
+## Quantitative Research and Financial Engineering
+
+### [Adaptive Financial State-Space Models](https://github.com/ikrrispatel/adaptive-financial-state-space-models)
+
+Python · NumPy · SciPy · [v0.1.0](https://github.com/ikrrispatel/adaptive-financial-state-space-models/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/adaptive-financial-state-space-models/blob/v0.1.0/README.md)
+
+Evaluates Kalman filters against historical data as it was available at the time. On the December 2025 ALFRED vintage, a last-value baseline beat the fixed filter on all three held-out series.
+
+### [Prediction Market Research Terminal](https://github.com/ikrrispatel/prediction-market-research-terminal)
+
+Python · DuckDB · Parquet · [v1.0.0](https://github.com/ikrrispatel/prediction-market-research-terminal/releases/tag/v1.0.0) · [Evidence](https://github.com/ikrrispatel/prediction-market-research-terminal/blob/v1.0.0/README.md)
+
+Measures probability calibration and backtests binary market strategies with walk-forward splits. The simulator accounts for fees, spread slippage, position limits and settlement.
+
+### [QuantScientist](https://github.com/ikrrispatel/quant-scientist)
+
+Python · SQLite · [v0.3.0](https://github.com/ikrrispatel/quant-scientist/releases/tag/v0.3.0) · [Evidence](https://github.com/ikrrispatel/quant-scientist/blob/v0.3.0/reports/french-research-report.md)
+
+Tested seven return signals across 25 Kenneth French portfolios. None survived false discovery rate correction. The study uses chronological validation and charges turnover costs. It excludes borrowing, financing and market impact.
+
+## Cybersecurity
+
+### [Agent Security Control Plane](https://github.com/ikrrispatel/agent-security-control-plane)
+
+Python · SQLite · MCP · [v0.1.1](https://github.com/ikrrispatel/agent-security-control-plane/releases/tag/v0.1.1) · [Evidence](https://github.com/ikrrispatel/agent-security-control-plane/blob/v0.1.1/README.md)
+
+Traces indirect permissions in agent configurations and checks tool requests before dispatch. A local gateway enforces versioned, default-deny rules independently of model output.
+
+### [Unbreak](https://github.com/ikrrispatel/Unbreak)
+
+TypeScript · Node.js · Playwright · [v2.0.0](https://github.com/ikrrispatel/Unbreak/releases/tag/v2.0.0) · [Evidence](https://github.com/ikrrispatel/Unbreak/blob/v2.0.0/README.md)
+
+Checks agent actions against an execution contract and verifies the result in an isolated browser. A local HTTP test compares baseline and protected runs with replayable audit records. Physical device behavior remains unverified.
+
+## Developer Infrastructure
+
+### [Siftline](https://github.com/ikrrispatel/high-performance-source-code-search-engine)
+
+Rust · Tree-sitter · [v0.1.0](https://github.com/ikrrispatel/high-performance-source-code-search-engine/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/high-performance-source-code-search-engine/blob/v0.1.0/README.md)
+
+Searching 11,364 source files for `SearcherBuilder` took a median of 165 µs with the index in memory. Trigram postings narrowed verification to 15 files. A fresh CLI run took 282 ms including startup and index loading, versus 188 ms for ripgrep.
+
+## Hackathon and Applied Engineering Projects
+
+### [Amends](https://github.com/ikrrispatel/Amends)
+
+TypeScript · Next.js · SQLite · [v0.2.0](https://github.com/ikrrispatel/Amends/releases/tag/v0.2.0) · [Evidence](https://github.com/ikrrispatel/Amends/blob/v0.2.0/README.md)
+
+Detects differences between intended and observed state across billing, workspace and messaging systems. Local test providers exercise plan-specific approval, checkpointed recovery and final state verification.
+
+### [Bursar Control Room](https://github.com/ikrrispatel/bursar-control-room)
+
+Python · FastAPI · SQLite · [Evidence](https://github.com/ikrrispatel/bursar-control-room/blob/HEAD/README.md)
+
+Reconciles invoices through a human review step before accounting entries can be posted. Decimal arithmetic checks financial fields and durable idempotency protects against repeat submissions.
+
+### [RELAY](https://github.com/ikrrispatel/relay-shopping-agent)
+
+Python · REST · [Evidence](https://github.com/ikrrispatel/relay-shopping-agent/blob/HEAD/README.md)
+
+Extends PayPilot with recovery when an approved shopping cart changes before checkout. The offline demo rejects stale approval, asks again for the replacement and permits a single mock capture.
+
+### [Resolve](https://github.com/ikrrispatel/resolve)
+
+TypeScript · Node.js · [v0.2.0](https://github.com/ikrrispatel/resolve/releases/tag/v0.2.0) · [Evidence](https://github.com/ikrrispatel/resolve/blob/v0.2.0/README.md)
+
+Routes stalled tasks to a resolver and requires independent validation and a settlement receipt before resuming. Sandbox examples demonstrate escalation after a failed check and abstention when the remaining budget is too small.
+<!-- portfolio:end -->
