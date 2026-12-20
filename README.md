@@ -23,6 +23,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 | :--- | :--- | :--- |
 | [Agent Security Control Plane](https://github.com/ikrrispatel/agent-security-control-plane) | Python · Cybersecurity · MCP · SQLite | Scans agent configuration, explains transitive permissions, and enforces default-deny tool requests at a bound pre-execution gateway. |
 | [CurbSense](https://github.com/ikrrispatel/curbsense) | Python · Computer Vision · Applied Machine Learning · Geospatial Analytics | Reproducible parking-occupancy inference with validated CNRPark provenance, camera-held-out evaluation, calibration, temporal analytics, and a bounded local evidence API. |
+| [DriftRod](https://github.com/ikrrispatel/adaptive-reinforcement-learning-simulator) | Python · PyTorch · MuJoCo · Reinforcement Learning | Tests whether recent control history helps a simulated rod recover from changing loads across paired training seeds. |
 | [Amends](https://github.com/ikrrispatel/Amends) | TypeScript · Next.js · SQLite · Workflow Orchestration · Reconciliation | Detects cross-provider state drift, gates checkpointed compensations behind a server-authenticated reviewer, and verifies five final invariants in a local TEST world. |
 | [Resolve](https://github.com/ikrrispatel/resolve) | TypeScript · Node.js · Event Sourcing · Agent Systems · Solana | Durable exception resolution with bounded concurrent workflows, provider-health routing, independent validation, idempotent settlement, and receipt-gated continuation. |
 | [Unbreak](https://github.com/ikrrispatel/Unbreak) | TypeScript · Node.js · Playwright · PhoneUse · Agent Security | Contract-bound execution verification with isolated browser evaluation, policy gates, audit, recovery, and replay. |
@@ -53,7 +54,7 @@ I build reliable software around AI agents, model evaluation, data, and automati
 
 ### ML & Quantitative Methods
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=flat-square&logoColor=white) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-0EA5E9?style=flat-square&logoColor=white) ![Probability & Statistics](https://img.shields.io/badge/Probability_%26_Statistics-0F766E?style=flat-square&logoColor=white) ![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-4F46E5?style=flat-square&logoColor=white) ![Algorithms](https://img.shields.io/badge/Algorithms-D97706?style=flat-square&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=flat-square&logoColor=white) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-0EA5E9?style=flat-square&logoColor=white) ![Probability & Statistics](https://img.shields.io/badge/Probability_%26_Statistics-0F766E?style=flat-square&logoColor=white) ![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-4F46E5?style=flat-square&logoColor=white) ![Algorithms](https://img.shields.io/badge/Algorithms-D97706?style=flat-square&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-2563EB?style=flat-square&logoColor=white)
 
 ### AI & Agentic Systems
 
