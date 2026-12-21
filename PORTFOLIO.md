@@ -25,6 +25,12 @@ Python · PyTorch · MuJoCo · [v0.1.0](https://github.com/ikrrispatel/adaptive-
 
 Tested whether torque history helps balance a simulated rod after a load change. Results across ten paired seeds were inconclusive. The estimated difference against memoryless PPO was +0.249 points out of 64, with a paired 95% bootstrap interval of −0.499 to +0.723.
 
+### [Low-Latency AI Inference Router](https://github.com/ikrrispatel/low-latency-ai-inference-router)
+
+Go · Python · llama.cpp · Metal · [v0.1.0](https://github.com/ikrrispatel/low-latency-ai-inference-router/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/low-latency-ai-inference-router/blob/v0.1.0/README.md)
+
+Schedules local LLM requests with bounded queues, prefix affinity and streaming failover before the first token. Measured 29,580 generated tokens across 17 conditions on one Apple M4 Pro. Shortest-work scheduling reduced median latency while increasing wait times for long outputs.
+
 ## Distributed Systems and Cloud Infrastructure
 
 ### [Distributed Workflow Execution Engine](https://github.com/ikrrispatel/distributed-workflow-execution-engine)
