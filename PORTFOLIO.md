@@ -31,6 +31,12 @@ Go · Python · llama.cpp · Metal · [v0.1.0](https://github.com/ikrrispatel/lo
 
 Schedules local LLM requests with bounded queues, prefix affinity and streaming failover before the first token. Measured 29,580 generated tokens across 17 conditions on one Apple M4 Pro. Shortest-work scheduling reduced median latency while increasing wait times for long outputs.
 
+### [Thermal Dispatch](https://github.com/ikrrispatel/intelligent-building-energy-optimization)
+
+Python · scikit-learn · SciPy · HiGHS · [v0.1.0](https://github.com/ikrrispatel/intelligent-building-energy-optimization/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/intelligent-building-energy-optimization/blob/v0.1.0/README.md)
+
+Forecasts building demand and simulates constrained HVAC and battery dispatch. Across 576 simulated building-hours, weather-aware MPC lowered the modeled bill 2.51% and peak demand 15.28% versus a scheduled rule. Electricity use rose 1.16% and modeled carbon rose 4.10%.
+
 ## Distributed Systems and Cloud Infrastructure
 
 ### [Distributed Workflow Execution Engine](https://github.com/ikrrispatel/distributed-workflow-execution-engine)
