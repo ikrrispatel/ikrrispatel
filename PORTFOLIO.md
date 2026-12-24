@@ -11,6 +11,12 @@ C++20 · [v0.1.0](https://github.com/ikrrispatel/high-performance-matching-engin
 
 Built a replayable price-time order book. Local inserts that didn’t cross the spread took 125 ns at p99. The Apple Clang arm64 run timed 100,000 one-lot orders at two prices. It excludes networking, concurrency and crossed orders.
 
+### [Pathweir](https://github.com/ikrrispatel/multi-network-connectivity-manager)
+
+Rust · Tokio · TCP · UDP · [v0.1.0](https://github.com/ikrrispatel/multi-network-connectivity-manager/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/multi-network-connectivity-manager/blob/v0.1.0/README.md)
+
+Selects paths for TCP echo requests using UDP health probes, bounded connection pools and one retry. In overloaded loopback trials with application-level faults, adaptive routing completed 1,179 of 1,440 offers. Lowest RTT and seeded random selection each completed 1,204.
+
 ## AI, Machine Learning and Robotics
 
 ### [CurbSense](https://github.com/ikrrispatel/curbsense)
