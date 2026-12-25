@@ -93,6 +93,12 @@ Checks agent actions against an execution contract and verifies the result in an
 
 ## Developer Infrastructure
 
+### [Branchloom](https://github.com/ikrrispatel/autonomous-software-testing-engine)
+
+Python · AST · pytest · Hypothesis · [v0.1.0](https://github.com/ikrrispatel/autonomous-software-testing-engine/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/autonomous-software-testing-engine/blob/v0.1.0/README.md)
+
+Generates tests for reviewed Python functions and reduces failures to replayable inputs. Across ten programs with controlled defects, combined and boundary generation each succeeded in 50/50 fixed-budget campaigns per pass. Random generation succeeded in 33/50. Boundary generation cost less than combined search.
+
 ### [Siftline](https://github.com/ikrrispatel/high-performance-source-code-search-engine)
 
 Rust · Tree-sitter · [v0.1.0](https://github.com/ikrrispatel/high-performance-source-code-search-engine/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/high-performance-source-code-search-engine/blob/v0.1.0/README.md)
