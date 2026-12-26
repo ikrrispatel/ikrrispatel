@@ -37,6 +37,12 @@ Go · Python · llama.cpp · Metal · [v0.1.0](https://github.com/ikrrispatel/lo
 
 Schedules local LLM requests with bounded queues, prefix affinity and streaming failover before the first token. Measured 29,580 generated tokens across 17 conditions on one Apple M4 Pro. Shortest-work scheduling reduced median latency while increasing wait times for long outputs.
 
+### [Passageway](https://github.com/ikrrispatel/graph-based-contextual-retrieval-engine)
+
+Python · NumPy · SQLite · ONNX Runtime · [v0.1.0](https://github.com/ikrrispatel/graph-based-contextual-retrieval-engine/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/graph-based-contextual-retrieval-engine/blob/v0.1.0/README.md)
+
+Retrieves linked passages under a token budget and traces each result to its source. On 200 held-out questions from a pooled HotpotQA subset, graph diffusion raised complete supporting-title recall at 10 from 77.5% to 87.0%. Weighted paths reached 90.5%. SciFact recall at 10 fell from 83.93% to 83.03% with diffusion.
+
 ### [Thermal Dispatch](https://github.com/ikrrispatel/intelligent-building-energy-optimization)
 
 Python · scikit-learn · SciPy · HiGHS · [v0.1.0](https://github.com/ikrrispatel/intelligent-building-energy-optimization/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/intelligent-building-energy-optimization/blob/v0.1.0/README.md)
