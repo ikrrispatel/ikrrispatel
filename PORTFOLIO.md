@@ -111,6 +111,12 @@ Rust · Tree-sitter · [v0.1.0](https://github.com/ikrrispatel/high-performance-
 
 Searching 11,364 source files for `SearcherBuilder` took a median of 165 µs with the index in memory. Trigram postings narrowed verification to 15 files. A fresh CLI run took 282 ms including startup and index loading, versus 188 ms for ripgrep.
 
+### [Strataform](https://github.com/ikrrispatel/visual-infrastructure-compiler)
+
+Rust · TypeScript · React · Terraform · Kubernetes · [v0.1.0](https://github.com/ikrrispatel/visual-infrastructure-compiler/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/visual-infrastructure-compiler/blob/v0.1.0/README.md)
+
+Compiles visual graphs and a typed language into Terraform data resources or Kubernetes objects. On synthetic graphs with 10,000 resources, median clean builds took 20.69 to 23.59 ms. Output matched across 1,200 paired edits. Incremental builds were slower in every measured condition.
+
 ## Hackathon and Applied Engineering Projects
 
 ### [Amends](https://github.com/ikrrispatel/Amends)
