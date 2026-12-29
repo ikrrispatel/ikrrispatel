@@ -17,6 +17,12 @@ Rust · Tokio · TCP · UDP · [v0.1.0](https://github.com/ikrrispatel/multi-net
 
 Selects paths for TCP echo requests using UDP health probes, bounded connection pools and one retry. In overloaded loopback trials with application-level faults, adaptive routing completed 1,179 of 1,440 offers. Lowest RTT and seeded random selection each completed 1,204.
 
+### [PollSpindle](https://github.com/ikrrispatel/pollspindle)
+
+Rust · Mio · Loom · [v0.1.0](https://github.com/ikrrispatel/pollspindle/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/pollspindle/blob/v0.1.0/reports/results.md)
+
+Cooperative Rust executor with bounded queues, work stealing and TCP readiness. In a mixed FIFO workload, shorter turns reduced short-job p99 from 32.09 to 7.19 ms. Long-job p99 rose from 32.21 to 44.70 ms as total polls increased from 10,000 to 29,000.
+
 ### [StrataKV](https://github.com/ikrrispatel/stratakv)
 
 C++20 · POSIX · CMake · [v0.1.0](https://github.com/ikrrispatel/stratakv/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/stratakv/blob/v0.1.0/reports/results.md)
