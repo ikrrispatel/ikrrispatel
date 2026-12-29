@@ -17,6 +17,12 @@ Rust · Tokio · TCP · UDP · [v0.1.0](https://github.com/ikrrispatel/multi-net
 
 Selects paths for TCP echo requests using UDP health probes, bounded connection pools and one retry. In overloaded loopback trials with application-level faults, adaptive routing completed 1,179 of 1,440 offers. Lowest RTT and seeded random selection each completed 1,204.
 
+### [StrataKV](https://github.com/ikrrispatel/stratakv)
+
+C++20 · POSIX · CMake · [v0.1.0](https://github.com/ikrrispatel/stratakv/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/stratakv/blob/v0.1.0/reports/results.md)
+
+Embedded key-value engine with immutable sorted tables and snapshot reads. Recovered 651 acknowledged batches across 41 process-kill trials. Full-base compaction increased write amplification as the dataset grew. Power loss was untested.
+
 ## AI, Machine Learning and Robotics
 
 ### [CurbSense](https://github.com/ikrrispatel/curbsense)
