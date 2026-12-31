@@ -11,6 +11,12 @@ C++20 · [v0.1.0](https://github.com/ikrrispatel/high-performance-matching-engin
 
 Built a replayable price-time order book. Local inserts that didn’t cross the spread took 125 ns at p99. The Apple Clang arm64 run timed 100,000 one-lot orders at two prices. It excludes networking, concurrency and crossed orders.
 
+### [MetalWeave](https://github.com/ikrrispatel/metalweave)
+
+C++20 · Objective-C++ · Metal Shading Language · [v0.1.0](https://github.com/ikrrispatel/metalweave/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/metalweave/blob/v0.1.0/reports/native-metal.md)
+
+Hardware-aware Apple Metal engine with independent CPU oracles and bounded parallel primitives. On an Apple M4 Pro, irregular 127×193×241 GEMM measured 0.481 ms CPU p50 versus 0.465 ms Metal p50; a 1,048,576-element reduction measured 0.539 ms CPU versus 0.694 ms Metal under synchronized end-to-end timing. The reduction includes synchronized host finalization and is not a pure GPU kernel-time comparison.
+
 ### [Pathweir](https://github.com/ikrrispatel/multi-network-connectivity-manager)
 
 Rust · Tokio · TCP · UDP · [v0.1.0](https://github.com/ikrrispatel/multi-network-connectivity-manager/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/multi-network-connectivity-manager/blob/v0.1.0/README.md)
