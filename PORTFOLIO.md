@@ -69,6 +69,12 @@ Go · PostgreSQL · [v0.1.0](https://github.com/ikrrispatel/distributed-workflow
 
 Workers reclaim expired tasks with leases and fencing tokens that prevent stale workers from committing results. A seeded in-memory fault trial recovered all 400 claims and rejected 50 stale completions. Database outages were outside that trial.
 
+### [KeelSprig](https://github.com/ikrrispatel/local-cloud-workload-platform)
+
+Go · Docker Engine · JavaScript · [v0.1.0](https://github.com/ikrrispatel/local-cloud-workload-platform/releases/tag/v0.1.0) · [Evidence](https://github.com/ikrrispatel/local-cloud-workload-platform/blob/v0.1.0/reports/results.md)
+
+Reconciles local Docker workloads with persistent resource reservations and health-gated rolling updates. In short single-host trials, rolling updates served 120/120 sampled requests with a third slot. Recreate served 38/113 with two slots. Both injected container failures recovered.
+
 ### [Predictive Kubernetes Autoscaler](https://github.com/ikrrispatel/predictive-kubernetes-autoscaler)
 
 Python · Kubernetes · Prometheus · [v0.1.1](https://github.com/ikrrispatel/predictive-kubernetes-autoscaler/releases/tag/v0.1.1) · [Evidence](https://github.com/ikrrispatel/predictive-kubernetes-autoscaler/blob/v0.1.1/README.md)
